@@ -1,0 +1,11 @@
+{
+  "title": "CSC Computer Education · Puliampatti",
+  "description": "Hands-on IT, programming, data science, and TallyPrime accounting courses in Puliampatti since 1986 — ISO 9001:2015 approved.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
